@@ -1,0 +1,24 @@
+{
+  "name": "popup-book-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion recreation of the pop-up book motion clip: more constraints make the work stand out",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render PopupBook out/popup-book.mp4",
+    "still": "remotion still PopupBook out/still.png --frame=600",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
